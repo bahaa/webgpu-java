@@ -37,7 +37,6 @@ jobs:
           java-version: '25'
           distribution: 'liberica'
           cache: maven
-          verify-signature: true
 
       - name: Install OpenGL dependencies
         run: |
